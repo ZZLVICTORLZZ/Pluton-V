@@ -1,0 +1,9 @@
+{
+  "globalStatus": "active",
+  "defaultMessage": "Tu mensualidad de Bucaneros del Golfo ha vencido. Comunícate con Desarrollos VR para reactivar el servicio.",
+  "contactWhatsApp": "",
+  "maxOfflineDays": 3,
+  "blockedUnits": [],
+  "blockedDevices": [],
+  "expirations": {}
+}
